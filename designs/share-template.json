@@ -1,0 +1,16 @@
+{
+  "format": "mxt8-design-card/0.1-draft",
+  "kind": "portal",
+  "title": "Replace with the name of your design",
+  "creator": "Replace with your credit",
+  "source": "https://example.org/your-project",
+  "revision": "Replace with the full source commit",
+  "entry": "effect.mjs",
+  "preview": "https://example.org/your-preview",
+  "licence": "Replace with the licence and attribution link",
+  "runtime": "Replace with the engine, version and dependencies",
+  "network": [],
+  "permissions": [],
+  "checks": [],
+  "fallback": "Describe a reduced-motion or unsupported-host alternative"
+}
