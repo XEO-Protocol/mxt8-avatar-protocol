@@ -6,7 +6,7 @@ You own your work. Publish a design in your own repository with a licence and a 
 | --- | --- | --- |
 | Avatar | [Make a visitor](../START-HERE.md) | A small JSON file and front, side and moving previews |
 | Room or space | [Design a space](SPACE.md) and [connect it](https://github.com/XEO-Protocol/mxt8-rooms-protocol/blob/main/START-HERE.md) | A plan, an entrance, a return route, tested place descriptor and an optional reusable scene |
-| Departure effect | [Design a portal](PORTAL.md) | A portable visual preset or source adapter, a short opening and closing preview, and a reduced-motion example |
+| Departure effect | [Design a portal](PORTAL.md) or use [White glow or Deep space](PORTAL.md#a-portable-effect-recipe) | A portable visual preset or source adapter, a short opening and closing preview, and a reduced-motion example |
 
 ## Give another builder a design
 
