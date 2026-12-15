@@ -1,0 +1,60 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#aff8de;--line:#ffffff24;--muted:#a7b1be;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f4f7f8;background:#0a0e16}
+body{margin:0;min-height:100vh;background:radial-gradient(75% 62% at 42% 35%,#14232f70,transparent)}
+main{width:min(1160px,91%);margin:auto;padding:0 0 18px}
+header,.brand,.intro,.controls,footer,.colours,.seg,.actions,#tints{display:flex;align-items:center}
+header,.intro,.controls,footer{justify-content:space-between}
+header{height:92px;border-bottom:1px solid var(--line)}
+.brand{gap:10px;font-size:22px;letter-spacing:-1px}
+.brand svg,.label{color:var(--mint)}
+.brand span{letter-spacing:0;font-size:16px;color:#b8bfcb;border-left:1px solid var(--line);padding-left:17px;margin-left:7px}
+h1,p{margin:0}
+h1{font-size:clamp(36px,4.25vw,58px);font-weight:570;letter-spacing:-.05em;line-height:1.06}
+.label,.key{font:600 11px/1.3 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
+.intro{margin:clamp(24px,5vh,56px) 0 27px;align-items:end}
+.intro .label{margin-bottom:12px}
+button{font:inherit;font-size:14px;font-weight:550;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:28px;min-height:44px;background:transparent;padding:0 19px;touch-action:manipulation}
+button:focus-visible{outline:3px solid white;outline-offset:4px}
+#motion span,#save span{display:inline-block;margin-right:7px;font-weight:bold}
+#save{background:var(--mint);color:#0a1720;font-weight:650;padding:0 20px}
+#save span{font-size:18px;margin:0 0 0 8px}
+.seg{background:#0a0e15;border:1px solid var(--line);border-radius:30px;padding:3px}
+.seg button{border:0;min-width:92px}
+.seg button[aria-pressed=true],.actions button[aria-pressed=true]{background:#e6ecf1;color:#101622}
+#choices{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;isolation:isolate}
+.card{display:flex;position:relative;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:0 0 21px 23px;min-height:0;aspect-ratio:.77;width:100%;overflow:hidden;border-radius:23px;background:radial-gradient(85% 60% at 50% 42%,color-mix(in srgb,var(--light) 17%,#10131e),transparent),linear-gradient(156deg,#171f2e,#101520 88%);text-align:left}
+.card[aria-pressed=true]{border-color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint)}
+.card[aria-pressed=true]::after{content:'✓';display:grid;place-items:center;position:absolute;right:16px;top:15px;width:24px;height:24px;background:var(--mint);color:#0a171c;border-radius:100%}
+.card::before{content:'';position:absolute;width:54%;height:10%;bottom:24%;left:23%;background:radial-gradient(closest-side,#01071080,transparent);border-radius:50%}
+.card .key{position:absolute;top:20px;left:21px;color:#d4d8e0}
+.card .name{font-size:clamp(20px,2vw,27px);font-weight:600;letter-spacing:-.04em}
+.card small{font-size:13px;color:#b7bfcf;margin-top:5px}
+#choices canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.controls{gap:16px;border-bottom:1px solid var(--line);padding:27px 0}
+#tints,.actions,.colours{gap:8px}
+.colours{gap:17px}
+.colours .label{color:var(--muted)}
+#tints button{position:relative;width:33px;height:44px;min-height:0;padding:0;border:0}
+#tints button::after{content:'';position:absolute;inset:9px 3.5px;border-radius:50%;background:var(--colour)}
+#tints button[aria-pressed=true]::after{outline:1.5px solid #fff;outline-offset:3px}
+footer{padding-top:22px;gap:10px}
+#picked{color:#dce4e8;font-size:16px;font-weight:500}
+#notice{font-size:14px;color:var(--muted);margin-top:8px}
+@media(hover:hover){button:hover{border-color:#ffffffe0}.seg button[aria-pressed=false]:hover,.actions button:not([aria-pressed=true]):hover{color:var(--mint)}#save:hover{background:white}.card:hover .name{color:var(--mint)}}
+@media(max-width:920px){.controls{flex-wrap:wrap}.card{padding-left:12px}.card small{font-size:11px}.actions button{padding:0 14px}}
+@media(max-width:760px){
+  main{width:92%}header{height:65px}.brand{font-size:18px;gap:6px}.brand svg{width:26px}.brand span{font-size:12px;padding-left:8px;margin-left:2px}
+  .intro{margin:24px 0 16px}.intro .label{font-size:10px;margin-bottom:6px}
+  h1{font-size:clamp(23px,6.8vw,36px)}
+  #choices{grid-template-columns:1fr 1fr;gap:9px}
+  .card{padding:0 0 13px 14px;aspect-ratio:.82;border-radius:17px}.card .key{left:13px;top:13px;font-size:10px}
+  .card[aria-pressed=true]::after{right:10px;top:9px;width:19px;height:19px;font-size:12px}
+  .card .name{font-size:19px}.card small{font-size:11px;margin-top:2px}.card::before{bottom:25%}
+  .seg button{min-width:0;min-height:39px;padding:0 13px}
+  #motion{font-size:12px;padding:0 10px;border:0}#motion span{margin-right:3px}
+  .controls{flex-direction:column;align-items:stretch;gap:9px;padding:12px 0 15px}
+  .actions,.colours,#tints{justify-content:space-between}#tints{flex:1;gap:2px}.colours{gap:8px}
+  .actions button{flex:1;padding:0 7px}button{font-size:13px}
+  footer{padding:14px 0 0}#save{padding:0 14px}#picked{font-size:13px}
+}
+@media(max-width:370px){.card small{display:none}.brand span{display:none}.seg button{padding:0 9px}#tints button{width:30px}}

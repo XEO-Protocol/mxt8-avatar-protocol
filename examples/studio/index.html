@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guest lights · MXT8 Avatar Studio</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <circle cx="20" cy="20" r="11.5" stroke="currentColor" stroke-width="2.2"/>
+      <ellipse cx="20" cy="20" rx="20" ry="6" transform="rotate(-37 20 20)" stroke="currentColor" stroke-width="2"/>
+      <circle cx="20" cy="20" r="3" fill="currentColor"/></svg><strong>MXT8</strong><span>Avatar Studio</span></div>
+    <button id="motion" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> Pause motion</button>
+  </header>
+  <div class="intro">
+    <div><p class="label">Guest lights</p><h1>Choose a face</h1></div>
+    <div class="seg" role="group" aria-label="Light style"><button data-style="pearl" aria-pressed="true">Pearl</button><button data-style="orbit" aria-pressed="false">Orbit</button></div>
+  </div>
+  <div id="choices" role="group" aria-label="Face designs"></div>
+  <section class="controls" aria-label="Appearance and expression">
+    <div class="colours"><span class="label">Tint</span><div id="tints" role="group" aria-label="Colour for all lights"></div></div>
+    <div class="actions">
+      <button id="toon" aria-pressed="false">Toon</button><button id="smile" aria-pressed="false">Smile</button>
+      <button id="wave">Wave</button><button id="turn" aria-pressed="false">Turn</button>
+    </div>
+  </section>
+  <footer>
+    <p id="picked" aria-live="polite"></p>
+    <button id="save">Save design <span aria-hidden="true">↓</span></button>
+  </footer>
+  <p id="notice" role="status"></p>
+  <noscript>Turn on JavaScript and WebGL 2 to compare the lights.</noscript>
+</main>
+<!--MODULES-->
+</body></html>

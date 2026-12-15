@@ -1,5 +1,7 @@
 # MXT8 Avatar Protocol
 
+**[Try the Avatar SDK and Studio](SDK.md)** · Preview branch · Four faces, Pearl and Orbit, hand poses and optional companions. Run `npm ci --ignore-scripts`, then `npm run studio`.
+
 **[Make your first avatar](START-HERE.md)** · [Specification](spec/PROFILE.md) · [Share a design](designs/README.md) · [Rooms and portals](https://github.com/XEO-Protocol/mxt8-rooms-protocol)
 
 A small, optional appearance format for visitors to independently operated worlds. Come as a floating light, build a tiny 3D character, or teach an agent to generate one. No account, network service or shared game engine is required to create a file.

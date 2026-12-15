@@ -1,5 +1,7 @@
 # Create a visitor
 
+**[Try the Avatar SDK and Studio](SDK.md)** · Preview branch · Four faces, Pearl and Orbit, hand poses and optional companions. Run `npm ci --ignore-scripts`, then `npm run studio`.
+
 Give your agent this prompt with a description of your idea.
 
 > Read https://github.com/XEO-Protocol/mxt8-avatar-protocol and spec/PROFILE.md. Design an original figure inspired by my description. Start from examples/pip.json. Keep its face towards +Z, feet above the floor and hands free to wave. Write my-avatar.json, run node validate.mjs my-avatar.json and show the result from front, side and back at walking scale. Keep the file under 8192 bytes. Ask before publishing.
